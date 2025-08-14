@@ -4,7 +4,8 @@
     --botao-azul: #106ee0;
     --cor-fundo: #00030c;
     --fonte-pricipal: 'inter';
-    --botao-azul-efeito: #448be2;
+    --botao-azul-efeito: #8abfff;
+    --cor-fonte-efeito: #2e1335;
 }
 
 body {
@@ -149,5 +150,5 @@ body {
 
 .container__botao:hover {
     background-color: var(--botao-azul-efeito);
-    
+    color: var(--cor-fonte-efeito)
 }
